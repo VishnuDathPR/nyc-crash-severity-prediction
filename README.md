@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🚦 NYC Motor Vehicle Collision — Injury Prediction ML Pipeline
 
 > End-to-end binary classification system that predicts whether a crash will result in injury, built on 9,000 real NYC collision records with an interactive Streamlit dashboard.
@@ -240,3 +241,6 @@ This project is licensed under the MIT License.
 
 - Dataset: [NYC Open Data — Motor Vehicle Collisions](https://data.cityofnewyork.us/Public-Safety/Motor-Vehicle-Collisions-Crashes/h9gi-nx95/about_data)
 - Libraries: scikit-learn, XGBoost, imbalanced-learn, Streamlit, Pandas, Matplotlib, Seaborn
+=======
+# Ml-project-1
+>>>>>>> 02e8a6b62f59c318937619b1075325996a532c20
